@@ -1,56 +1,61 @@
-<div align="center">
+# Hey, I'm Ori
 
-# Ori Cohen
+I'm a computer science student. I mostly build games, desktop apps and backend stuff, and lately I've been getting old games to run on modern PCs.
 
-**Computer Science student · Software Developer**
+## Old games
 
-I like building projects that help me understand how software works — especially backend systems, games, legacy code, and lower-level development.
+<a href="https://github.com/oric212/BT2-Recomp"><img src="https://raw.githubusercontent.com/oric212/BT2-Recomp/HEAD/assets/BT2%20Recomp%20Banner.png" alt="BT2 Recomp" width="100%"></a>
 
-</div>
+**[BT2-Recomp](https://github.com/oric212/BT2-Recomp)** · C++
 
-## Projects
+Dragon Ball Z: Budokai Tenkaichi 2 (PS2) as a native Windows program, not an emulator. The game's code gets translated to C++ with PS2Recomp. Has online versus, 60 fps battles, widescreen and HD textures. You need your own copy of the game.
 
-### [BlipBlop-Modern](https://github.com/oric212/BlipBlop-Modern)
-Modernizing the original **Blip & Blop** for modern Windows while keeping the original game intact.
+**[BlipBlop-Modern](https://github.com/oric212/BlipBlop-Modern)** · C++, SDL2
 
-`C++` `SDL2` `CMake` `Windows`
+A childhood classic of mine. I updated the original source so it runs on 64-bit Windows with modern displays and controllers. The game itself is the same.
 
-### [GuessMarket](https://github.com/oric212/GuessMarket)
-A multi-user prediction market with **LMSR** and **order book** trading, a REST server, JavaFX client, and web client.
+**[GameBoy-Emulator](https://github.com/oric212/GameBoy-Emulator)** · C++
 
-`Java` `Tomcat` `REST` `JavaFX` `JavaScript`
+Very early, right now it only inspects cartridges. I'm writing all the emulator code by hand, since the point is to learn how the hardware works.
 
-### [Fridge9000](https://github.com/netanel770/Fridge9000)
-A smart-fridge platform combining computer vision, inventory management, OCR, freshness analysis, and a human-in-the-loop ML workflow for improving product detection.
+## Apps
 
-`Python` `FastAPI` `React Native` `TypeScript` `YOLO` `PostgreSQL`
+<table>
+  <tr>
+    <td width="50%" align="center"><a href="https://github.com/oric212/Controller-Diagnostics-Tool"><img src="https://raw.githubusercontent.com/oric212/Controller-Diagnostics-Tool/HEAD/docs/screenshots/dashboard.png" alt="Controller Diagnostics Tool" height="220"></a></td>
+    <td width="50%" align="center"><a href="https://github.com/oric212/GradePilot"><img src="https://raw.githubusercontent.com/oric212/GradePilot/HEAD/screenshots/01-home.jpg" alt="GradePilot" height="220"></a></td>
+  </tr>
+  <tr>
+    <td valign="top"><b><a href="https://github.com/oric212/Controller-Diagnostics-Tool">Controller Diagnostics Tool</a></b> · C#, WPF<br>Shows what your controller is doing: buttons, stick drift, dead zones and range.</td>
+    <td valign="top"><b><a href="https://github.com/oric212/GradePilot">GradePilot</a></b> · C#, JavaScript, SQLite<br>Tracks degree grades in Hebrew and English. The ones I tried had ads and were annoying, so I built my own.</td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://github.com/oric212/LyricsMatch"><img src="https://raw.githubusercontent.com/oric212/LyricsMatch/HEAD/docs/screenshots/car-view.png" alt="LyricsMatch car view" height="320"></a></td>
+    <td align="center"><a href="https://github.com/idanyossi/SpaceXonix"><img src="https://raw.githubusercontent.com/idanyossi/SpaceXonix/HEAD/docs/media/gameplay.gif" alt="SpaceXonix gameplay" height="320"></a></td>
+  </tr>
+  <tr>
+    <td valign="top"><b><a href="https://github.com/oric212/LyricsMatch">LyricsMatch</a></b> · Kotlin, C#<br>Live lyrics for whatever you're playing. I wanted karaoke in the car.</td>
+    <td valign="top"><b><a href="https://github.com/idanyossi/SpaceXonix">SpaceXonix</a></b> · C#, Unity<br>AirXonix in space, for Android and Windows. Made with <a href="https://github.com/idanyossi">idanyossi</a>.</td>
+  </tr>
+</table>
 
-### [SpaceXonix](https://github.com/idanyossi/SpaceXonix)
-A Unity territory-capture game inspired by **AirXonix**, with enemies, power-ups, stage mechanics, and PC/Android controls.
+## Bigger projects
 
-`C#` `Unity`
+**[Fridge9000](https://github.com/netanel770/Fridge9000)** · Python, FastAPI, React Native, PostgreSQL
+
+A smart fridge app, built with [netanel770](https://github.com/netanel770) and [AlbeAlrod](https://github.com/AlbeAlrod). It scans the fridge with YOLO, tracks what's inside and when it expires, and reads receipts. When it gets a product wrong you can correct it, and the corrections are used to train the next model.
+
+**[GuessMarket](https://github.com/oric212/GuessMarket)** · Java, Tomcat, JavaFX, JavaScript
+
+A prediction market with two ways to trade, LMSR and an order book. One Java server, with a desktop client and a web client. Built with [idodai12-blip](https://github.com/idodai12-blip).
+
+## What I use
+
+**Languages:** C, C++, C#, Java, Kotlin, Python, JavaScript, TypeScript  
+**Backend:** FastAPI, Tomcat, PostgreSQL, SQLite, Docker  
+**Apps and games:** Unity, SDL2, WPF, JavaFX, React Native  
+**Build:** CMake, Git
 
 ---
 
-## Tech Stack
-
-<div align="center">
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Unity](https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white)
-![SDL2](https://img.shields.io/badge/SDL2-1C76B7?style=for-the-badge&logoColor=white)
-![CMake](https://img.shields.io/badge/CMake-064F8C?style=for-the-badge&logo=cmake&logoColor=white)
-![Tomcat](https://img.shields.io/badge/Tomcat-F8DC75?style=for-the-badge&logo=apachetomcat&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-
-</div>
+<sub>Profile picture: <a href="https://opengameart.org/content/moon-and-sea-pixel-art-background">Moon and Sea</a> by Craftpix, <a href="https://static.opengameart.org/OGA-BY-3.0.txt">OGA-BY 3.0</a>. Cropped, with brighter colors.</sub>
