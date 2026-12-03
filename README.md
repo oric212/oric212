@@ -10,9 +10,6 @@ Budokai Tenkaichi 2 from the PS2, recompiled to run natively on Windows. *C++*
 [**BlipBlop-Modern**](https://github.com/oric212/BlipBlop-Modern)<br>
 A game from my childhood, updated for modern Windows. *C++, SDL2*
 
-[**GameBoy-Emulator**](https://github.com/oric212/GameBoy-Emulator)<br>
-Game Boy emulator I'm writing by hand to learn low-level programming (just started). *C++*
-
 [**Fridge9000**](https://github.com/netanel770/Fridge9000)<br>
 Smart fridge that recognizes products and tracks expiration dates, a team project. *Python, FastAPI, React Native*
 
