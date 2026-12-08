@@ -22,3 +22,13 @@ for src in sorted(glob.glob('src/*.svg')):
     out = 'img/' + os.path.basename(src)
     open(out, 'w', encoding='utf-8').write(svg)
     print(out, round(len(svg) / 1024), 'KB')
+
+# Point the README at each card with a content hash (img/x.svg?v=abc123), so browsers and GitHub's cache
+# fetch the new image whenever a card changes instead of showing a stale copy.
+import hashlib
+readme = open('README.md', encoding='utf-8').read()
+for out in glob.glob('img/*.svg'):
+    v = hashlib.sha1(open(out, 'rb').read()).hexdigest()[:8]
+    name = 'img/' + os.path.basename(out)
+    readme = re.sub(re.escape(name) + r'(\?v=\w+)?"', f'{name}?v={v}"', readme)
+open('README.md', 'w', encoding='utf-8').write(readme)
