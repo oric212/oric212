@@ -6,9 +6,9 @@ from collections import defaultdict
 from xml.sax.saxutils import escape as esc
 
 LOGIN = 'oric212'
-ACC = '#3dffa2'      # accent colour: change this one value to re-theme every card
-ACC_DIM = ['#123d2a', '#1d6b47', '#2bb877', ACC]   # heatmap shades, low -> high
-ACC_INK = '#0e3322'  # small text on an accent background
+ACC = '#5cb8ff'      # accent colour: change this one value to re-theme every card
+ACC_DIM = ['#102a44', '#18487a', '#2f7fd0', ACC]   # heatmap shades, low -> high
+ACC_INK = '#0b2a45'  # small text on an accent background
 
 HEAD = '''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" role="img" aria-label="{a}">
 <style>
@@ -150,7 +150,7 @@ cut = [vals[int(len(vals) * f)] for f in (.25, .5, .75)] if vals else [1, 2, 3]
 def shade(n):
     if not n: return '#17171c', None
     lv = sum(n > c for c in cut)
-    return ACC_DIM[lv], ['#a8e6c8', '#f1f1ec', '#0e0e11', '#0e0e11'][lv]
+    return ACC_DIM[lv], ['#a9d4ff', '#f1f1ec', '#0e0e11', '#0e0e11'][lv]
 cells, labels, seen = [], [], set()
 for ci, w_ in enumerate(last):
     x = 48 + ci * 42.4

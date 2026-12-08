@@ -12,6 +12,6 @@
 <text x="46" y="70" class="s up" font-size="32" font-weight="800" letter-spacing="-1" fill="#f1f1ec">GuessMarket</text>
 <text x="532" y="68" class="m up" font-size="16" font-weight="700" fill="#7f7f88" text-anchor="end">★ 0</text>
 <text x="48" y="108" class="m up" font-size="15" fill="#b9b9c0" style="animation-delay:.1s">Prediction market with LMSR pricing and order book</text><text x="48" y="132" class="m up" font-size="15" fill="#b9b9c0" style="animation-delay:.1s">trading.</text>
-<circle cx="54" cy="173" r="6" fill="#3dffa2"/><text x="70" y="178" class="m up" font-size="14" fill="#d9d9d4" style="animation-delay:.2s">Java · Tomcat · JavaFX</text>
+<circle cx="54" cy="173" r="6" fill="#5cb8ff"/><text x="70" y="178" class="m up" font-size="14" fill="#d9d9d4" style="animation-delay:.2s">Java · Tomcat · JavaFX</text>
 
 </svg>
