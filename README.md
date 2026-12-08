@@ -1,32 +1,21 @@
-# Ori Cohen
+<img src="img/hero.svg" width="100%" alt="Hi, I'm Ori. CS student and software developer. I take old games apart and get them running on modern PCs.">
 
-Computer science student and software developer. I like taking old games apart to see how they work and getting them running on modern PCs. I also build apps and backend systems.
+<img src="img/stats.svg" width="100%" alt="My GitHub numbers">
 
-## Projects
+<p>
+  <a href="https://github.com/oric212/BT2-Recomp"><img src="img/p-bt2.svg" width="49%" alt="BT2-Recomp: Budokai Tenkaichi 2 recompiled to run natively on Windows"></a>
+  <a href="https://github.com/oric212/LyricsMatch"><img src="img/p-lyrics.svg" width="49%" alt="LyricsMatch: live lyrics for karaoke in the car"></a>
+  <a href="https://github.com/oric212/BlipBlop-Modern"><img src="img/p-blipblop.svg" width="49%" alt="BlipBlop-Modern: a childhood game updated for modern Windows"></a>
+  <a href="https://github.com/netanel770/Fridge9000"><img src="img/p-fridge.svg" width="49%" alt="Fridge9000: smart fridge, a team project"></a>
+  <a href="https://github.com/oric212/GuessMarket"><img src="img/p-guess.svg" width="49%" alt="GuessMarket: prediction market with LMSR and order book trading"></a>
+  <a href="https://github.com/oric212/GradePilot"><img src="img/p-grade.svg" width="49%" alt="GradePilot: degree grade tracker"></a>
+  <a href="https://github.com/idanyossi/SpaceXonix"><img src="img/p-spacex.svg" width="49%" alt="SpaceXonix: AirXonix with a space theme, a team project"></a>
+  <a href="https://github.com/oric212/JobBot"><img src="img/p-jobbot.svg" width="49%" alt="JobBot: a job-application agent"></a>
+</p>
 
-[**BT2-Recomp**](https://github.com/oric212/BT2-Recomp)<br>
-Budokai Tenkaichi 2 from the PS2, recompiled to run natively on Windows. *C++*
+<img src="img/heatmap.svg" width="100%" alt="Contributions per day, last 6 months">
+<img src="img/months.svg" width="100%" alt="Contributions per month, last 12 months">
+<img src="img/terminal.svg" width="100%" alt="whoami and what I'm doing now">
+<img src="img/stack.svg" width="100%" alt="Languages, frameworks and tools I use">
 
-[**BlipBlop-Modern**](https://github.com/oric212/BlipBlop-Modern)<br>
-A game from my childhood, updated for modern Windows. *C++, SDL2*
-
-[**Fridge9000**](https://github.com/netanel770/Fridge9000)<br>
-Smart fridge that recognizes products and tracks expiration dates, a team project. *Python, FastAPI, React Native*
-
-[**GuessMarket**](https://github.com/oric212/GuessMarket)<br>
-Prediction market with LMSR and order book trading. *Java, Tomcat, JavaFX*
-
-[**LyricsMatch**](https://github.com/oric212/LyricsMatch)<br>
-Live lyrics for karaoke in the car, on Android and Windows. *Kotlin, C#*
-
-[**GradePilot**](https://github.com/oric212/GradePilot)<br>
-Degree grade tracker without the ads, in Hebrew and English. *C#, JavaScript, SQLite*
-
-[**SpaceXonix**](https://github.com/idanyossi/SpaceXonix)<br>
-AirXonix with a space theme, a team project. *C#, Unity*
-
-## Tech
-
-**Languages:** C, C++, C#, Java, Kotlin, Python, JavaScript, TypeScript  
-**Frameworks:** FastAPI, React Native, JavaFX, WPF, Unity, SDL2  
-**Tools:** PostgreSQL, SQLite, Docker, CMake, Git
+<p align="center"><sub>Cards drawn by <code>draw.py</code> · numbers redrawn every night by a GitHub Action</sub></p>
