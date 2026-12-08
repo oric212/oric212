@@ -194,16 +194,17 @@ PROJECTS = [  # (file, repo, description, tech, team project?)
     ('p-guess', 'oric212/GuessMarket', 'Prediction market with LMSR pricing and order book trading.', 'Java · Tomcat · JavaFX', 0),
     ('p-grade', 'oric212/GradePilot', 'Degree grade tracker without the ads, in Hebrew and English.', 'C# · JavaScript · SQLite', 0),
     ('p-spacex', 'idanyossi/SpaceXonix', 'AirXonix with a space theme.', 'C# · Unity', 1),
-    ('p-jobbot', 'oric212/JobBot', "A frustrated junior's job-application agent.", 'Python · Claude · Playwright', 0),
+    ('p-controller', 'oric212/Controller-Diagnostics-Tool', 'Desktop app that checks that every button and stick on a controller works.', 'C#', 0),
 ]
 for i, (fname, repo, desc, tech, team) in enumerate(PROJECTS):
-    stars = rest(f'repos/{repo}')['stargazers_count']
+    try: stars = rest(f'repos/{repo}')['stargazers_count']
+    except Exception as e: print('stars unavailable for', repo, e); stars = 0
     name = repo.split('/')[1]
     hot = i == 0
     dl = textwrap.wrap(desc, 50)[:2]
     tag = f'<rect x="{532 - 128}" y="158" width="128" height="30" rx="15" fill="#15151a" stroke="#2c2c34"/><text x="{532 - 64}" y="178" class="m" font-size="13" fill="#9d9da5" text-anchor="middle">team project</text>' if team else ''
     w(fname, HEAD.format(w=580, h=220, a=f'{name}: {desc} {tech}. {stars} stars.', css='') + DOTS + card(580, 220, ACC if hot else '#26262d') + f'''
-<text x="46" y="70" class="s up" font-size="32" font-weight="800" letter-spacing="-1" fill="#f1f1ec">{esc(name)}</text>
+<text x="46" y="70" class="s up" font-size="{32 if len(name) < 22 else 26}" font-weight="800" letter-spacing="-1" fill="#f1f1ec">{esc(name)}</text>
 <text x="532" y="68" class="m up" font-size="16" font-weight="700" fill="{ACC if stars else '#7f7f88'}" text-anchor="end">★ {stars}</text>
 ''' + ''.join(f'<text x="48" y="{108 + j*24}" class="m up" font-size="15" fill="#b9b9c0" style="animation-delay:.1s">{esc(l)}</text>' for j, l in enumerate(dl)) + f'''
 <circle cx="54" cy="173" r="6" fill="{ACC}"/><text x="70" y="178" class="m up" font-size="14" fill="#d9d9d4" style="animation-delay:.2s">{esc(tech)}</text>

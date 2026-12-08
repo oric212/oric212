@@ -10,7 +10,7 @@
   <a href="https://github.com/oric212/GuessMarket"><img src="img/p-guess.svg" width="49%" alt="GuessMarket: prediction market with LMSR and order book trading"></a>
   <a href="https://github.com/oric212/GradePilot"><img src="img/p-grade.svg" width="49%" alt="GradePilot: degree grade tracker"></a>
   <a href="https://github.com/idanyossi/SpaceXonix"><img src="img/p-spacex.svg" width="49%" alt="SpaceXonix: AirXonix with a space theme, a team project"></a>
-  <a href="https://github.com/oric212/JobBot"><img src="img/p-jobbot.svg" width="49%" alt="JobBot: a job-application agent"></a>
+  <a href="https://github.com/oric212/Controller-Diagnostics-Tool"><img src="img/p-controller.svg" width="49%" alt="Controller-Diagnostics-Tool: checks that a controller works"></a>
 </p>
 
 <img src="img/heatmap.svg" width="100%" alt="Contributions per day, last 6 months">
