@@ -64,10 +64,12 @@ w('hero', HEAD.format(w=1200, h=300, a="Hi, I'm Ori. CS student and software dev
 lines = [('$', 'whoami', 'p'), ('', 'ori cohen  ·  cs student  ·  software developer', 'b'),
          ('', 'I take old games apart and get them running on modern PCs.', 'o'),
          ('$', 'cat now.txt', 'p'),
-         ('→', 'recompiling Budokai Tenkaichi 2 (PS2) to run natively on Windows', 'n'),
+         ('→', "Ultimate Budokai Tenkaichi: BT3's combat and BT2's story in one PC game", 'n'),
+         ('→', 'BT2-Recomp: Budokai Tenkaichi 2 (PS2), native on Windows and Linux', 'n'),
+         ('→', 'recompiling Hugo: The Evil Mirror (PS1) into a native Windows game', 'n'),
          ('→', 'LyricsMatch: live, line-by-line lyrics for karaoke in the car', 'n'),
          ('→', 'building apps and backends with FastAPI, React Native and JavaFX', 'n'),
-         ('→', 'learning big data: Hadoop and Spark on Amazon EMR', 'n')]
+         ('→', 'learning big data: Hadoop, Spark and Spark SQL', 'n')]
 y, out = 112, []
 for i, (p, t, k) in enumerate(lines):
     if k == 'p' and i: y += 12
@@ -79,7 +81,7 @@ for i, (p, t, k) in enumerate(lines):
     y += 34
 H = y + 52
 out.append(f'<g class="ty" style="animation-delay:{.4 + len(lines)*.35:.2f}s"><text x="64" y="{y + 12}" class="m" font-size="18" font-weight="700" fill="{ACC}">$</text><rect x="90" y="{y - 3}" width="11" height="20" fill="{ACC}" class="bl"/></g>')
-w('terminal', HEAD.format(w=1200, h=H + 20, a='whoami: Ori Cohen, CS student and software developer. Now: recompiling Budokai Tenkaichi 2 for Windows, LyricsMatch, apps and backends, learning Hadoop and Spark.',
+w('terminal', HEAD.format(w=1200, h=H + 20, a='whoami: Ori Cohen, CS student and software developer. Now: Ultimate Budokai Tenkaichi, BT2-Recomp for Windows and Linux, recompiling Hugo: The Evil Mirror, LyricsMatch, apps and backends, learning Hadoop, Spark and Spark SQL.',
   css='.ty{animation:ty .5s steps(18) both}@keyframes ty{from{clip-path:inset(0 100% 0 0)}}.bl{animation:bl 1.1s steps(1) infinite}@keyframes bl{50%{opacity:0}}') + DOTS + card(1200, H + 20) + f'''
 <rect x="24" y="24" width="1152" height="{H - 28}" rx="14" fill="#121217" stroke="#26262d"/>
 <circle cx="50" cy="52" r="6" fill="#ff6b6b"/><circle cx="70" cy="52" r="6" fill="#3a3a42"/><circle cx="90" cy="52" r="6" fill="{ACC}"/>
@@ -187,14 +189,14 @@ w('months', HEAD.format(w=1200, h=370, a=f'Contributions per month over the last
 
 # project cards: live star counts, two cards per row in the README
 PROJECTS = [  # (file, repo, description, tech, team project?)
-    ('p-bt2', 'oric212/BT2-Recomp', 'Budokai Tenkaichi 2 from the PS2, recompiled to run natively on Windows.', 'C++', 0),
+    ('p-bt2', 'oric212/BT2-Recomp', 'Budokai Tenkaichi 2 from the PS2, recompiled to run natively on Windows and Linux.', 'C++', 0),
+    ('p-ubt', 'oric212/Ultimate-Budokai-Tenkaichi', "Budokai Tenkaichi 3's combat and Budokai Tenkaichi 2's story, in one PC game.", 'C · Python', 0),
     ('p-lyrics', 'oric212/LyricsMatch', 'Live lyrics for karaoke in the car, on Android, Android Auto and Windows.', 'Kotlin · C#', 0),
     ('p-blipblop', 'oric212/BlipBlop-Modern', 'A game from my childhood, updated for modern Windows.', 'C++ · SDL2', 0),
     ('p-fridge', 'netanel770/Fridge9000', 'Smart fridge that recognizes products and tracks expiration dates.', 'Python · FastAPI · React Native', 1),
     ('p-guess', 'oric212/GuessMarket', 'Prediction market with LMSR pricing and order book trading.', 'Java · Tomcat · JavaFX', 0),
     ('p-grade', 'oric212/GradePilot', 'Degree grade tracker without the ads, in Hebrew and English.', 'C# · JavaScript · SQLite', 0),
     ('p-spacex', 'idanyossi/SpaceXonix', 'AirXonix with a space theme.', 'C# · Unity', 1),
-    ('p-controller', 'oric212/Controller-Diagnostics-Tool', 'Desktop app that checks that every button and stick on a controller works.', 'C#', 0),
 ]
 for i, (fname, repo, desc, tech, team) in enumerate(PROJECTS):
     try: stars = rest(f'repos/{repo}')['stargazers_count']
